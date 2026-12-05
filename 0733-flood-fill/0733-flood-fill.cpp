@@ -10,6 +10,7 @@ class Solution {
         dfs(ans, row, col + 1, prevc, newc);
         dfs(ans, row, col - 1, prevc, newc);
     }
+
 public:
     vector<vector<int>> floodFill(vector<vector<int>>& image, int sr, int sc, int color) {
         vector<vector<int>> ans = image;
