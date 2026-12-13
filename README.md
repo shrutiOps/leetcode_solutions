@@ -67,6 +67,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0733-flood-fill](https://github.com/shrutiOps/leetcode_solutions/tree/master/0733-flood-fill) |
 | [0805-split-array-with-same-average](https://github.com/shrutiOps/leetcode_solutions/tree/master/0805-split-array-with-same-average) |
 | [0877-stone-game](https://github.com/shrutiOps/leetcode_solutions/tree/master/0877-stone-game) |
+| [0956-tallest-billboard](https://github.com/shrutiOps/leetcode_solutions/tree/master/0956-tallest-billboard) |
 | [1046-last-stone-weight](https://github.com/shrutiOps/leetcode_solutions/tree/master/1046-last-stone-weight) |
 | [1140-stone-game-ii](https://github.com/shrutiOps/leetcode_solutions/tree/master/1140-stone-game-ii) |
 | [1254-number-of-closed-islands](https://github.com/shrutiOps/leetcode_solutions/tree/master/1254-number-of-closed-islands) |
@@ -292,6 +293,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0805-split-array-with-same-average](https://github.com/shrutiOps/leetcode_solutions/tree/master/0805-split-array-with-same-average) |
 | [0877-stone-game](https://github.com/shrutiOps/leetcode_solutions/tree/master/0877-stone-game) |
 | [0940-distinct-subsequences-ii](https://github.com/shrutiOps/leetcode_solutions/tree/master/0940-distinct-subsequences-ii) |
+| [0956-tallest-billboard](https://github.com/shrutiOps/leetcode_solutions/tree/master/0956-tallest-billboard) |
 | [1140-stone-game-ii](https://github.com/shrutiOps/leetcode_solutions/tree/master/1140-stone-game-ii) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/shrutiOps/leetcode_solutions/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/shrutiOps/leetcode_solutions/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
@@ -716,8 +718,17 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0805-split-array-with-same-average](https://github.com/shrutiOps/leetcode_solutions/tree/master/0805-split-array-with-same-average) |
+| [0956-tallest-billboard](https://github.com/shrutiOps/leetcode_solutions/tree/master/0956-tallest-billboard) |
 ## Bitmask
 |  |
 | ------- |
 | [0805-split-array-with-same-average](https://github.com/shrutiOps/leetcode_solutions/tree/master/0805-split-array-with-same-average) |
+## Knapsack Problem
+|  |
+| ------- |
+| [0956-tallest-billboard](https://github.com/shrutiOps/leetcode_solutions/tree/master/0956-tallest-billboard) |
+## 0-1 Knapsack
+|  |
+| ------- |
+| [0956-tallest-billboard](https://github.com/shrutiOps/leetcode_solutions/tree/master/0956-tallest-billboard) |
 <!---LeetCode Topics End-->
