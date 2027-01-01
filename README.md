@@ -154,6 +154,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/shrutiOps/leetcode_solutions/tree/master/0004-median-of-two-sorted-arrays) |
 | [0222-count-complete-tree-nodes](https://github.com/shrutiOps/leetcode_solutions/tree/master/0222-count-complete-tree-nodes) |
+| [0278-first-bad-version](https://github.com/shrutiOps/leetcode_solutions/tree/master/0278-first-bad-version) |
 | [0327-count-of-range-sum](https://github.com/shrutiOps/leetcode_solutions/tree/master/0327-count-of-range-sum) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/shrutiOps/leetcode_solutions/tree/master/0350-intersection-of-two-arrays-ii) |
 | [1201-ugly-number-iii](https://github.com/shrutiOps/leetcode_solutions/tree/master/1201-ugly-number-iii) |
@@ -796,4 +797,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/shrutiOps/leetcode_solutions/tree/master/0319-bulb-switcher) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/shrutiOps/leetcode_solutions/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
